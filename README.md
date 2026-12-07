@@ -33,6 +33,12 @@ Manual install:
 
 Community plugins must be turned on: if you see "Restricted Mode", turn it off first.
 
+### BRAT
+
+1. Install [BRAT](https://github.com/TfTHacker/obsidian42-brat).
+2. In BRAT, choose **Add Beta plugin** and enter `MaxHasBeenUsed/obsidian-visual-column-selection`.
+3. Enable **Visual Column Selection** in *Settings → Community plugins*.
+
 ## Build
 
 This project uses [pnpm](https://pnpm.io/), pinned via `packageManager` in `package.json` (Corepack can provide it).
