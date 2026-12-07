@@ -1,0 +1,9 @@
+{
+	"id": "visual-column-selection",
+	"name": "Visual Column Selection",
+	"version": "1.0.0",
+	"minAppVersion": "1.12.0",
+	"description": "Rectangular selection by visual column for CJK/fullwidth text, including Vim visual blocks.",
+	"author": "MaxHasBeenUsed",
+	"isDesktopOnly": true
+}

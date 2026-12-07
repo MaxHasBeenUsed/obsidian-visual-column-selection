@@ -1,0 +1,30 @@
+{
+	"name": "visual-column-selection",
+	"version": "1.0.0",
+	"description": "Rectangular selection by visual column for CJK/fullwidth text in Obsidian.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mts",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mts production",
+		"test": "vitest run",
+		"version": "node version-bump.mts && git add manifest.json versions.json"
+	},
+	"keywords": [
+		"obsidian",
+		"codemirror",
+		"selection"
+	],
+	"license": "MIT",
+	"packageManager": "pnpm@12.1.0",
+	"devDependencies": {
+		"@codemirror/state": "6.7.6",
+		"@codemirror/view": "6.44.2",
+		"@types/node": "^22.15.17",
+		"builtin-modules": "^5.0.0",
+		"esbuild": "0.25.5",
+		"obsidian": "latest",
+		"tslib": "^2.8.1",
+		"typescript": "^5.8.3",
+		"vitest": "^3.2.4"
+	}
+}
